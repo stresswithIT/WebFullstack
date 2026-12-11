@@ -1,0 +1,4 @@
+node_modules/
+dist/
+Note_Typescript .txt
+.env
